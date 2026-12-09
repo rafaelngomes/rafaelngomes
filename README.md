@@ -2,7 +2,7 @@
 
 🎓 Estudante de **Sistemas de Informação na FIAP**
 💻 Interessado em **Infraestrutura de TI e Análise de Dados**
-🚀 Buscando **oportunidades de estágio na área de tecnologia**
+🚀 Buscando **oportunidades de trabalho na área de tecnologia**
 
 ---
 
